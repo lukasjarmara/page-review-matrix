@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Review Matrix for Confluence — Documentation</title>
+  <meta name="description" content="Page Review Matrix for Confluence Cloud: a live tree of subpages with the native page status, reviewers, review due dates and bulk status changes. Runs on Atlassian.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C66E4'/%3E%3Crect x='7' y='8' width='18' height='3' rx='1.5' fill='white'/%3E%3Crect x='11' y='14.5' width='14' height='3' rx='1.5' fill='white'/%3E%3Crect x='11' y='21' width='14' height='3' rx='1.5' fill='%234BCE97'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0C66E4"/><rect x="7" y="8" width="18" height="3" rx="1.5" fill="#fff"/><rect x="11" y="14.5" width="14" height="3" rx="1.5" fill="#fff"/><rect x="11" y="21" width="14" height="3" rx="1.5" fill="#4BCE97"/></svg>
+        Page Review Matrix
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Docs</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">&#10003; Runs on Atlassian</span>
+          <h1>Page Review Matrix for Confluence</h1>
+          <p class="lead">One macro turns a page into a live review dashboard for all its subpages: the <strong>native Confluence page status</strong>, a <strong>reviewer</strong>, a <strong>review due date</strong> and <strong>bulk status changes</strong>, right in the table. Built for Confluence Cloud Standard. No Premium needed.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#quick-start">Quick start</a>
+            <a class="btn btn-secondary" href="#faq">FAQ</a>
+            <a class="btn btn-secondary" href="support.html">Get support</a>
+          </div>
+        </div>
+
+        <figure class="mock" aria-label="Illustration of the Page Review Matrix macro" style="margin:0">
+          <div class="mock-bar">
+            <strong>Page Review Matrix</strong>
+            <span class="mock-chip">My reviews</span>
+            <span class="mock-chip">Overdue or expired</span>
+            <span class="mock-chip">2 selected &middot; Set page status &#9662;</span>
+          </div>
+          <div class="mock-scroll">
+            <table>
+              <thead>
+                <tr><th scope="col"><span class="box"></span></th><th scope="col">Page</th><th scope="col">Status</th><th scope="col">Reviewer</th><th scope="col">Due</th><th scope="col">Review</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="box"></span></td><td>&#9662; Security policies</td><td><span class="lozenge lz-success">Verified</span></td><td><span class="avatar">AK</span>A. Kim</td><td>2027-03-01</td><td><span class="lozenge lz-success">On track</span></td></tr>
+                <tr class="sel"><td><span class="box on"></span></td><td class="indent-1">Access control</td><td><span class="lozenge lz-progress">In progress</span></td><td><span class="avatar">JN</span>J. Novak</td><td>2026-11-30</td><td><span class="lozenge lz-danger">Overdue</span></td></tr>
+                <tr class="sel"><td><span class="box on"></span></td><td class="indent-1">&#9662; Incident response</td><td><span class="lozenge lz-warning">Ready for review</span></td><td><span class="avatar">JN</span>J. Novak</td><td>2026-12-10</td><td><span class="lozenge lz-warning">Due soon</span></td></tr>
+                <tr><td><span class="box"></span></td><td class="indent-2">Runbook: outage</td><td><span class="lozenge lz-neutral">Rough draft</span></td><td><span class="avatar">MS</span>M. Silva</td><td>&mdash;</td><td><span class="lozenge lz-danger">Expired</span></td></tr>
+                <tr><td><span class="box"></span></td><td class="indent-1">Vendor review</td><td><span class="lozenge lz-success">Verified</span></td><td><span class="avatar">AK</span>A. Kim</td><td>2027-05-15</td><td><span class="lozenge lz-success">On track</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="quick-start">
+      <div class="container">
+        <h2>Quick start in 3 steps</h2>
+        <ol class="steps">
+          <li>
+            <h3>Install the app</h3>
+            <p>A Confluence site admin installs <strong>Page Review Matrix for Confluence</strong> from the Atlassian Marketplace (<em>Apps &rarr; Explore more apps</em>). Nothing to configure. There's no admin page and no account to create.</p>
+          </li>
+          <li>
+            <h3>Insert the macro</h3>
+            <p>Open the parent page of the pages you want to track, click <em>Edit</em>, type <kbd>/Page Review Matrix</kbd> and publish. By default the matrix lists <strong>all subpages of that page</strong>.</p>
+          </li>
+          <li>
+            <h3>Review in the table</h3>
+            <p>Change a page status inline, assign a reviewer and a due date, or select several rows and use the <strong>bulk toolbar</strong>. Changes write the native Confluence page status, so the page byline shows it too.</p>
+          </li>
+        </ol>
+        <p class="subtle" style="margin-top:16px">Optional: open the macro settings (pencil icon in the editor) to choose another root page, hide columns, set a default review cycle or mirror the status as page labels. See <a href="#configuration">Configuration</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Live tree of subpages</h3>
+            <p>Every subpage of the root page, up to 500 pages, shown as an expandable tree in its real page order. New and moved pages show up the next time the matrix loads, so there's no list to maintain.</p>
+          </div>
+          <div class="card">
+            <h3>Native page status</h3>
+            <p>Reads and writes the built-in Confluence page status (<em>Rough draft</em>, <em>In progress</em>, <em>Ready for review</em>, <em>Verified</em> and your space's custom statuses). It doesn't create a parallel status system.</p>
+          </div>
+          <div class="card">
+            <h3>Bulk changes</h3>
+            <p>Select rows (or <em>Select with children</em>) and set the status, reviewer or review due date, or mark the pages as reviewed. Every page gets its own result, for example &ldquo;28 OK / 2 failed (2 no permission)&rdquo;.</p>
+          </div>
+          <div class="card">
+            <h3>Reviewers &amp; review dates</h3>
+            <p>One reviewer per page, a due date and a review cycle of 30, 90, 180 or 365 days. <em>Mark as reviewed</em> records who reviewed the page and when, then schedules the next due date automatically.</p>
+          </div>
+          <div class="card">
+            <h3>Overdue &amp; expired badges</h3>
+            <p>Each page gets a <span class="lozenge lz-warning">Due soon</span>, <span class="lozenge lz-danger">Overdue</span> or <span class="lozenge lz-danger">Expired</span> badge based on its review dates. Filter by <em>My reviews</em>, <em>Overdue or expired</em>, page status or title.</p>
+          </div>
+          <div class="card">
+            <h3>History &amp; CSV export</h3>
+            <p>Each page shows its last 50 changes: who changed what, and when. Export the filtered table to CSV (UTF-8, opens in Excel), or copy it to the clipboard.</p>
+          </div>
+          <div class="card">
+            <h3>Permission-aware</h3>
+            <p>Every read and write runs as the signed-in user. People only see pages they're allowed to view and can only change pages they're allowed to edit. Restricted pages leave no trace.</p>
+          </div>
+          <div class="card">
+            <h3>Optional label mirror</h3>
+            <p>Mirror the native status as a page label (e.g. <code>review-in-progress</code>) for CQL, the Content by Label macro or other tools that read labels.</p>
+          </div>
+          <div class="card">
+            <h3>Runs on Atlassian</h3>
+            <p>All code and data stay on Atlassian's Forge platform. There are no external servers, no tracking and no external network calls. Light and dark themes are supported.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="review-health">
+      <div class="container">
+        <h2>How review dates work</h2>
+        <div class="prose">
+          <p>The review badge is calculated each time the matrix loads. It isn't stored. If more than one badge applies, the strongest one is shown.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Badge</th><th scope="col">When it appears</th></tr></thead>
+            <tbody>
+              <tr><td><span class="lozenge lz-danger">Expired</span></td><td>The last review is older than the page's review cycle (e.g. last reviewed 100 days ago with a 90-day cycle).</td></tr>
+              <tr><td><span class="lozenge lz-danger">Overdue</span></td><td>The review due date is in the past.</td></tr>
+              <tr><td><span class="lozenge lz-warning">Due soon</span></td><td>The review due date is within the next 7 days.</td></tr>
+              <tr><td><span class="lozenge lz-success">On track</span></td><td>A review is scheduled and isn't due within 7 days.</td></tr>
+              <tr><td>&mdash;</td><td>No due date and no review cycle are set.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="prose subtle"><em>Mark as reviewed</em> records today's date and your account as the last review. If the page has a review cycle, the next due date is set to <em>today + cycle</em>. Assigning a reviewer or due date to a page without a cycle applies the macro's default cycle (90 days unless changed).</p>
+      </div>
+    </section>
+
+    <section class="section" id="configuration">
+      <div class="container">
+        <h2>Configuration</h2>
+        <p class="prose">All settings are optional and stored inside the macro on the page (Confluence's own macro configuration). Edit the page, select the macro and click the pencil icon.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Setting</th><th scope="col">Default</th><th scope="col">What it does</th></tr></thead>
+            <tbody>
+              <tr><td>Root page ID</td><td>Empty (this page)</td><td>The numeric ID of the page whose subpages are listed (from the page URL <code>/pages/<strong>123456</strong>/</code>). Leave empty to use the page that contains the macro.</td></tr>
+              <tr><td>Visible columns</td><td>All</td><td>Page status, Reviewer, Review due date, Review cycle, Overdue/Expired badge, Last reviewed, Last modified. The page title is always shown.</td></tr>
+              <tr><td>Default review cycle</td><td>90 days</td><td>30, 90, 180, 365 days or none. Applied when a page first gets a reviewer, a due date or a review.</td></tr>
+              <tr><td>Mirror status to labels</td><td>Off</td><td>When on, each status change also sets a label <code>&lt;prefix&gt;&lt;status&gt;</code> and removes the previous mirror label.</td></tr>
+              <tr><td>Label prefix</td><td><code>review-</code></td><td>Lowercase letters, digits, &ldquo;-&rdquo; or &ldquo;_&rdquo;, up to 31 characters. Example: &ldquo;In progress&rdquo; &rarr; <code>review-in-progress</code>.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="permissions">
+      <div class="container">
+        <h2>Permissions &amp; limits</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Who sees what</h3>
+            <ul>
+              <li>A page appears in the matrix only if the viewer has permission to view it.</li>
+              <li>Status, reviewer and due-date controls are enabled only on pages the viewer can edit.</li>
+              <li>Hidden pages never show up in rows, counts, filters, history, CSV exports or error messages.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Limits in version 1</h3>
+            <ul>
+              <li>Up to <strong>500 visible pages</strong> per macro.</li>
+              <li>One reviewer per page.</li>
+              <li>The available statuses are the ones your space allows. The app doesn't add any.</li>
+              <li>English user interface.</li>
+              <li>No e-mail or comment reminders. Use the badges and the <em>My reviews</em> filter instead.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2>FAQ</h2>
+
+        <details id="faq-500">
+          <summary>What happens when a page tree has more than 500 pages?</summary>
+          <p>The macro shows <em>&ldquo;This page tree has more than 500 pages. Choose a lower root page in the macro settings.&rdquo;</em> instead of the table. Only pages <strong>you</strong> can see count toward the limit, and the exact number isn't shown, so restricted pages can't be counted that way.</p>
+          <p>Fix: set the <em>Root page ID</em> to a lower page, or add several macros (e.g. one per section). No data is lost.</p>
+        </details>
+
+        <details id="faq-move">
+          <summary>What happens when I move a page?</summary>
+          <p>The review data (reviewer, due date, cycle, last review, history) belongs to the page itself, not to the macro, so it moves with the page.</p>
+          <ul>
+            <li><strong>Moved within the tree:</strong> the page appears at its new position the next time the matrix loads.</li>
+            <li><strong>Moved out of the tree:</strong> it disappears from this matrix and appears, with all its data, in any matrix whose tree now contains it.</li>
+            <li><strong>Moved into the tree:</strong> it appears automatically, with any review data it already had.</li>
+          </ul>
+          <p>The native page status is part of the page in Confluence and always moves with it.</p>
+        </details>
+
+        <details id="faq-copy">
+          <summary>What happens when I copy a page (or a page tree)?</summary>
+          <p>A copy is a <strong>new page with a new page ID</strong>. It starts with <strong>no</strong> reviewer, due date, review cycle or history: review data isn't duplicated, so a copied template doesn't inherit someone else's review obligations. Whether the copy keeps the page status depends on Confluence's own copy behaviour.</p>
+          <p>If the copied page contains the macro, its settings are copied with it. With an <strong>empty root page ID</strong> (the default), the copy shows its own subpages. With an <strong>explicit root page ID</strong>, the copy still points to the original tree. Edit the macro settings on the copy if that's not what you want.</p>
+        </details>
+
+        <details id="faq-delete">
+          <summary>What happens when a page is deleted or restored?</summary>
+          <p>A page in the trash disappears from the matrix. If it's restored, it comes back with its review data. When a page is <strong>permanently deleted</strong> (purged), the app deletes its review data automatically. Its history entries are kept until the 365-day audit retention removes them.</p>
+        </details>
+
+        <details id="faq-plans">
+          <summary>Which Confluence plans are supported?</summary>
+          <p>Confluence Cloud Free, Standard, Premium and Enterprise. It's designed for <strong>Standard</strong>: it uses only the native page status and standard REST APIs, with no Premium-only features. Confluence Data Center isn't supported.</p>
+        </details>
+
+        <details id="faq-status">
+          <summary>Why can't I pick a certain status, or why is the status list empty?</summary>
+          <p>The list comes from Confluence: the default statuses plus the custom statuses your space admin allows (<em>Space settings &rarr; Page status</em>). You need edit permission on a page to change its status. If a space admin has turned page statuses off, the list is empty.</p>
+        </details>
+
+        <details id="faq-conflict">
+          <summary>Two people edited the same row at the same time. What happens?</summary>
+          <p>The second save doesn't overwrite the first. The row is reported as a <em>conflict</em> and reloaded with the latest values, so you can apply your change again with full context.</p>
+        </details>
+
+        <details id="faq-bulk">
+          <summary>How fast are bulk changes, and what if some pages fail?</summary>
+          <p>Pages are processed in small batches as you, so Confluence's rate limits and permissions apply as usual. Each page gets its own result: <em>OK</em> (updated or already set) or <em>failed</em> with the reason (<em>no permission</em>, <em>conflict</em>, <em>unavailable</em>, <em>error</em>). If Confluence asks the app to slow down, the run waits the requested time and continues. If the wait would be longer than a minute, the run stops and tells you which pages weren't sent, so you can re-run them later.</p>
+        </details>
+
+        <details id="faq-license">
+          <summary>What happens if the licence expires or I uninstall the app?</summary>
+          <p>Without an active licence the macro shows &ldquo;Page Review Matrix needs an active license&rdquo; instead of the table. Your pages and their <strong>native page statuses</strong> are untouched because they belong to Confluence. Mirror labels also stay on the pages. Reviewer, due-date and history data is kept while the app is installed. After uninstalling, Atlassian deletes the app's hosted data under the Forge platform's data retention rules. See the <a href="privacy.html#retention">Privacy Policy</a>.</p>
+        </details>
+
+        <details id="faq-reminders">
+          <summary>Does the app send reminders?</summary>
+          <p>Not in version 1. The app sends no e-mails, comments or notifications. Use the <em>My reviews</em> and <em>Overdue or expired</em> filters to find pages that need attention.</p>
+        </details>
+
+        <details id="faq-data">
+          <summary>What data does the app store, and where?</summary>
+          <p>Only page IDs, Atlassian account IDs and review metadata (dates, cycle, history of changes), stored in Atlassian-hosted Forge SQL. It doesn't store names, e-mail addresses, page titles or page content, and nothing leaves Atlassian Cloud. Details: <a href="privacy.html">Privacy Policy</a> and <a href="security.html">Security &amp; Data Residency</a>.</p>
+        </details>
+
+        <details id="faq-csv">
+          <summary>Is the CSV export safe to open in Excel?</summary>
+          <p>Yes. The file is created in your browser (it isn't sent anywhere), encoded as UTF-8 with BOM for correct accents, and cells that could be read as spreadsheet formulas are neutralised (<a href="security.html#csv">CSV injection protection</a>). It contains only rows you can see with the current filters.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="more">
+      <div class="container">
+        <h2>Trust &amp; help</h2>
+        <div class="cards">
+          <a class="card" href="privacy.html">
+            <h3>Privacy Policy &rarr;</h3>
+            <p>What is stored (IDs only), retention, GDPR and account deletion.</p>
+          </a>
+          <a class="card" href="security.html">
+            <h3>Security &amp; Data Residency &rarr;</h3>
+            <p>Runs on Atlassian architecture, user-level permissions, data location.</p>
+          </a>
+          <a class="card" href="support.html">
+            <h3>Support &amp; SLA &rarr;</h3>
+            <p>Contact, support hours, response times and how to report a bug.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Page Review Matrix for Confluence. Not affiliated with or endorsed by Atlassian. Confluence is a trademark of Atlassian.</p>
+      <ul>
+        <li><a href="index.html">Docs</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

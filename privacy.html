@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Page Review Matrix for Confluence</title>
+  <meta name="description" content="Privacy Policy for Page Review Matrix for Confluence: Runs on Atlassian, no external data transfer, no subprocessors, stores only page IDs, account IDs and review metadata.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C66E4'/%3E%3Crect x='7' y='8' width='18' height='3' rx='1.5' fill='white'/%3E%3Crect x='11' y='14.5' width='14' height='3' rx='1.5' fill='white'/%3E%3Crect x='11' y='21' width='14' height='3' rx='1.5' fill='%234BCE97'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0C66E4"/><rect x="7" y="8" width="18" height="3" rx="1.5" fill="#fff"/><rect x="11" y="14.5" width="14" height="3" rx="1.5" fill="#fff"/><rect x="11" y="21" width="14" height="3" rx="1.5" fill="#4BCE97"/></svg>
+        Page Review Matrix
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Docs</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-title">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Page Review Matrix for Confluence &middot; Effective date: 6 December 2026 &middot; Version 1.0</p>
+      </div>
+
+      <div class="callout success prose">
+        <p><strong>In short:</strong> the app <strong>runs on Atlassian</strong>. It has no servers of its own, makes no external network calls, uses no third parties and no subprocessors besides Atlassian, and uses no analytics. It stores only <strong>page IDs</strong>, <strong>Atlassian account IDs</strong> and review metadata in Atlassian-hosted Forge SQL. It never stores names, e-mail addresses, avatars, page titles or page content. The publisher can't access your data.</p>
+      </div>
+
+      <nav class="toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#who">Who we are</a></li>
+          <li><a href="#scope">Scope</a></li>
+          <li><a href="#architecture">How the app is hosted</a></li>
+          <li><a href="#collected">Data the app stores</a></li>
+          <li><a href="#not-collected">Data the app never stores</a></li>
+          <li><a href="#processed">Data processed but not stored</a></li>
+          <li><a href="#purpose">Purpose &amp; legal basis</a></li>
+          <li><a href="#sharing">Third parties &amp; subprocessors</a></li>
+          <li><a href="#retention">Retention &amp; deletion</a></li>
+          <li><a href="#gdpr">GDPR &amp; account deletion</a></li>
+          <li><a href="#rights">Your rights</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#website">This website</a></li>
+          <li><a href="#changes">Changes &amp; contact</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section class="section" id="who">
+          <h2>1. Who we are</h2>
+          <p>Page Review Matrix for Confluence (&ldquo;the app&rdquo;) is published on the Atlassian Marketplace by <strong>Lukáš Jarmara</strong>, Czech Republic (&ldquo;we&rdquo;, &ldquo;us&rdquo;). Contact: <a href="mailto:lukas.jarmara@gmail.com">lukas.jarmara@gmail.com</a>.</p>
+          <p>For personal data processed inside your Confluence site, your organisation (the Atlassian customer) is the <strong>data controller</strong>. Atlassian hosts and runs the app on its Forge platform. Because the app runs entirely on Atlassian infrastructure and sends no data to us, <strong>we can't access, view or export</strong> any data the app stores on your site.</p>
+        </section>
+
+        <section class="section" id="scope">
+          <h2>2. Scope</h2>
+          <p>This policy covers the Page Review Matrix Forge app for Confluence Cloud and this documentation website. Your use of Confluence Cloud itself is covered by <a href="https://www.atlassian.com/legal/privacy-policy">Atlassian's Privacy Policy</a>.</p>
+        </section>
+
+        <section class="section" id="architecture">
+          <h2>3. How the app is hosted (&ldquo;Runs on Atlassian&rdquo;)</h2>
+          <ul>
+            <li>The app is built on <strong>Atlassian Forge</strong> and qualifies for the <strong>Runs on Atlassian</strong> programme: all code runs on Atlassian's infrastructure and all data is stored in Atlassian-hosted storage.</li>
+            <li>The app declares <strong>no remote back ends</strong> (<code>remotes</code>) and <strong>no external permissions</strong> (<code>permissions.external</code>). Forge enforces this at runtime, so the app <strong>technically can't</strong> send data outside Atlassian.</li>
+            <li>The user interface bundles all its code, styles and fonts. It loads nothing from CDNs, uses no web fonts or tracking pixels, and sets no cookies.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="collected">
+          <h2>4. Data the app stores</h2>
+          <p>The app stores data in <strong>Forge SQL</strong>, a database hosted by Atlassian and isolated per Confluence installation. It keeps two tables:</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th scope="col">Table</th><th scope="col">Fields</th><th scope="col">Personal data?</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><code>page_review</code></td>
+                  <td><code>page_id</code>; reviewer <code>accountId</code>; review due date; review cycle (days); last-reviewed timestamp and <code>accountId</code>; last-updated timestamp and <code>accountId</code>; an internal version number used to prevent conflicting edits.</td>
+                  <td>Atlassian account IDs (pseudonymous identifiers) only.</td>
+                </tr>
+                <tr>
+                  <td><code>review_audit</code></td>
+                  <td><code>page_id</code>; actor <code>accountId</code>; changed field (page status, label, reviewer, due date, cycle, reviewed); old and new value (a status name, a label name, a date, a number of days or an <code>accountId</code>); batch ID; timestamp.</td>
+                  <td>Atlassian account IDs only.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The macro settings (root page ID, visible columns, default cycle, label prefix) are stored by <strong>Confluence itself</strong> as part of the macro on the page, not by the app.</p>
+          <p>When a user changes a page status or labels through the app, the change is written to <strong>Confluence</strong> (native page status, page labels) under that user's identity. It's then Confluence data, covered by your Atlassian agreement.</p>
+          <p>Forge platform logs written by the app contain only IDs and error codes (never names, e-mail addresses, page titles or search queries). Atlassian keeps them under its Forge log retention policy.</p>
+        </section>
+
+        <section class="section" id="not-collected">
+          <h2>5. Data the app never stores</h2>
+          <ul>
+            <li>Names, display names, e-mail addresses, avatars or other profile data</li>
+            <li>Page titles, page content, comments or attachments</li>
+            <li>Search terms</li>
+            <li>IP addresses, device data, cookies, usage analytics or telemetry</li>
+            <li>Payment data. Licensing and billing are handled entirely by Atlassian.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="processed">
+          <h2>6. Data processed but not stored</h2>
+          <p>To display the matrix, the app reads from Confluence <strong>as the signed-in user</strong>: page titles, page hierarchy, page status, labels, last-modified dates and, for the reviewer picker, display names and avatars. This data goes straight to the user's browser inside Confluence and is <strong>never written</strong> to the app's database or logs. Display names are cached only in browser memory and are discarded when the page is closed.</p>
+          <p>The <strong>CSV export</strong> is created in the user's browser and saved to the user's device. It's never uploaded anywhere.</p>
+        </section>
+
+        <section class="section" id="purpose">
+          <h2>7. Purpose &amp; legal basis</h2>
+          <p>Account IDs are stored only to provide the app's features: showing the assigned reviewer, recording who marked a page as reviewed, and keeping the change history. The app doesn't profile users, make automated decisions, advertise, or sell or share data. Under the GDPR, the controller (your organisation) typically relies on its legitimate interest in managing documentation reviews (Art. 6(1)(f)).</p>
+        </section>
+
+        <section class="section" id="sharing">
+          <h2>8. Third parties &amp; subprocessors</h2>
+          <p><strong>None.</strong> The app uses no third-party services, analytics, error-tracking or e-mail providers. Its only hosting and infrastructure provider is <strong>Atlassian</strong> (Forge platform, Forge SQL), under your existing agreement with Atlassian. No data is transferred to the publisher or to any other party.</p>
+        </section>
+
+        <section class="section" id="retention">
+          <h2>9. Retention &amp; deletion</h2>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th scope="col">Data</th><th scope="col">Retention</th></tr></thead>
+              <tbody>
+                <tr><td>Change history (<code>review_audit</code>)</td><td><strong>365 days</strong>. A daily job deletes older entries automatically.</td></tr>
+                <tr><td>Review metadata (<code>page_review</code>)</td><td>While the page exists and the app is installed. Deleted automatically when the page is permanently deleted (purged) in Confluence.</td></tr>
+                <tr><td>Account IDs of closed Atlassian accounts</td><td>Anonymised automatically, normally within 24 hours of Atlassian reporting the account as closed (see <a href="#gdpr">GDPR</a>).</td></tr>
+                <tr><td>All app data after uninstalling</td><td>Deleted by Atlassian under the Forge platform's data retention rules for uninstalled apps.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section" id="gdpr">
+          <h2>10. GDPR &amp; account deletion</h2>
+          <p>The app uses Atlassian's <strong>Personal Data Reporting API</strong> (Forge scope <code>report:personal-data</code>):</p>
+          <ul>
+            <li>Once a day, the app reports the account IDs it stores to Atlassian, in batches.</li>
+            <li>If Atlassian reports an account as <strong>closed</strong> (for example after a &ldquo;right to be forgotten&rdquo; request), the app immediately <strong>anonymises</strong> that account: it removes it as a reviewer and replaces it with an anonymous placeholder in &ldquo;last reviewed by&rdquo;, &ldquo;updated by&rdquo; and every history entry, including reviewer changes.</li>
+            <li>Because the app never stores names or e-mail addresses, there's no profile data to refresh when a user changes their name.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="rights">
+          <h2>11. Your rights</h2>
+          <p>Under the GDPR and similar laws you can ask for access, correction, deletion, restriction or portability of your personal data, and you can object to processing. Because your organisation controls the data and we have no access to it:</p>
+          <ul>
+            <li><strong>Access/export:</strong> any user can see a page's history in the app. Users with access can export the matrix to CSV.</li>
+            <li><strong>Correction:</strong> users with edit permission can change or remove the reviewer and dates in the app.</li>
+            <li><strong>Deletion:</strong> closing your Atlassian account triggers automatic anonymisation (section 10). Your site admin can also uninstall the app.</li>
+            <li>Contact your organisation's Confluence administrator first. We're happy to help at <a href="mailto:lukas.jarmara@gmail.com">lukas.jarmara@gmail.com</a>.</li>
+          </ul>
+          <p>You also have the right to complain to a supervisory authority. In the Czech Republic that's the Office for Personal Data Protection (<em>&Uacute;řad pro ochranu osobn&iacute;ch &uacute;dajů</em>, uoou.gov.cz).</p>
+        </section>
+
+        <section class="section" id="security">
+          <h2>12. Security</h2>
+          <p>All access to Confluence runs with the signed-in user's own permissions, and every request is validated on the server. Data is protected by Atlassian's platform security, including encryption in transit and at rest. See <a href="security.html">Security &amp; Data Residency</a>.</p>
+        </section>
+
+        <section class="section" id="website">
+          <h2>13. This website</h2>
+          <p>This documentation site is static. It uses no cookies, analytics, tracking, forms or external fonts or scripts. The hosting provider (GitHub Pages or Cloudflare Pages) may process standard server logs, such as IP addresses, under its own privacy policy to deliver and secure the site.</p>
+        </section>
+
+        <section class="section" id="changes">
+          <h2>14. Changes &amp; contact</h2>
+          <p>We'll publish any changes to this policy on this page and update the effective date. Material changes, such as a new type of stored data, will also be announced in the app's Marketplace release notes before they take effect.</p>
+          <p>Questions: <a href="mailto:lukas.jarmara@gmail.com">lukas.jarmara@gmail.com</a> &middot; Lukáš Jarmara, Czech Republic (available upon request via lukas.jarmara@gmail.com).</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Page Review Matrix for Confluence. Not affiliated with or endorsed by Atlassian. Confluence is a trademark of Atlassian.</p>
+      <ul>
+        <li><a href="index.html">Docs</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
