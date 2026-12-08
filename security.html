@@ -164,8 +164,8 @@
         <ul>
           <li>All app data is stored in <strong>Atlassian-hosted Forge SQL</strong> and processed by <strong>Atlassian Forge</strong> functions. No data leaves Atlassian Cloud, and the publisher has no copy and no access.</li>
           <li>The data location follows Atlassian's data residency support for Forge-hosted storage. If your organisation has pinned its product data to a location, the app's data follows Atlassian's Forge data residency rules for that location. See Atlassian's documentation on <a href="https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/">data residency</a> for the current list of locations and in-scope data.</li>
-          <li>Native page statuses and mirror labels are Confluence data. They're stored with your Confluence content and follow its residency.</li>
-          <li>The app makes no transfers outside Atlassian, so no extra transfer mechanism (such as Standard Contractual Clauses) is needed for the app beyond your agreement with Atlassian.</li>
+          <li>Native page statuses and status labels are Confluence data. They're stored with your Confluence content and follow its residency.</li>
+          <li>In-scope data includes page IDs, account IDs, reviewer assignments, due dates, review cycles and change history in Forge SQL. Operational Forge logs containing identifiers and error codes are outside the app’s residency scope.</li>
         </ul>
       </div>
     </section>
@@ -178,14 +178,15 @@
           <thead><tr><th scope="col">Scope</th><th scope="col">Used for</th></tr></thead>
           <tbody>
             <tr><td><code>read:<wbr>confluence-content.summary</code></td><td>Reading the page tree and page summaries through the Confluence search and content APIs</td></tr>
-            <tr><td><code>write:<wbr>confluence-content</code></td><td>Setting or clearing the native page status and mirror labels through the content APIs</td></tr>
+            <tr><td><code>write:<wbr>confluence-content</code></td><td>Setting or clearing the native page status and adding the optional status label through the content APIs</td></tr>
             <tr><td><code>search:<wbr>confluence</code></td><td>Finding subpages of the root page (CQL <code>ancestor=</code>) and searching users for the reviewer picker</td></tr>
-            <tr><td><code>read:<wbr>page:<wbr>confluence</code></td><td>Checking page visibility, edit permission, ancestors and labels</td></tr>
+            <tr><td><code>read:<wbr>page:<wbr>confluence</code></td><td>Checking page visibility, edit permission and reading labels</td></tr>
+            <tr><td><code>read:<wbr>content.metadata:<wbr>confluence</code></td><td>Reading a page's ancestors (v2 API) to verify that every page you change really belongs to the macro's page tree</td></tr>
             <tr><td><code>read:<wbr>hierarchical-content:<wbr>confluence</code></td><td>Reading the direct children of pages and folders (fallback tree loading)</td></tr>
             <tr><td><code>read:<wbr>content-details:<wbr>confluence</code></td><td>Reading a page's current status and its available statuses</td></tr>
             <tr><td><code>write:<wbr>content:<wbr>confluence</code></td><td>Writing or removing a page's native status</td></tr>
-            <tr><td><code>read:<wbr>label:<wbr>confluence</code></td><td>Reading labels to keep the optional status label mirror correct</td></tr>
-            <tr><td><code>write:<wbr>label:<wbr>confluence</code></td><td>Adding or removing the optional status mirror label</td></tr>
+            <tr><td><code>read:<wbr>label:<wbr>confluence</code></td><td>Reading a page's labels so the optional status label is added only once</td></tr>
+            <tr><td><code>write:<wbr>label:<wbr>confluence</code></td><td>Adding the optional status label. The app never removes labels.</td></tr>
             <tr><td><code>read:<wbr>user:<wbr>confluence</code></td><td>Showing reviewer names live (never stored) and the user picker</td></tr>
             <tr><td><code>report:<wbr>personal-data</code></td><td>Daily GDPR personal data reporting and anonymisation of closed accounts</td></tr>
           </tbody>

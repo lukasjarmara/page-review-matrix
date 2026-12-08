@@ -114,7 +114,7 @@
           <p>Change a page status inline, assign a reviewer and a due date, or select several rows and use the <strong>bulk toolbar</strong>. Changes write the native Confluence page status, so the page byline shows it too.</p>
         </li>
       </ol>
-      <p class="subtle after-steps">Optional: open the macro settings (pencil icon in the editor) to choose another root page, hide columns, set a default review cycle or mirror the status as page labels. See <a href="#configuration">Configuration</a>.</p>
+      <p class="subtle after-steps">Optional: open the macro settings (pencil icon in the editor) to choose another root page, hide columns, set a default review cycle or add status labels. See <a href="#configuration">Configuration</a>.</p>
       </section>
 
     <section class="section" id="features">
@@ -149,8 +149,8 @@
           <p>Every read and write runs as the signed-in user. People only see pages they're allowed to view and can only change pages they're allowed to edit. Restricted pages leave no trace.</p>
         </div>
         <div class="card">
-          <h3>Optional label mirror</h3>
-          <p>Mirror the native status as a page label (e.g. <code>review-in-progress</code>) for CQL, the Content by Label macro or other tools that read labels.</p>
+          <h3>Optional status labels</h3>
+          <p>Add the native status as a page label (e.g. <code>review-in-progress</code>) for CQL, the Content by Label macro or other tools that read labels. Labels are only added, never removed.</p>
         </div>
         <div class="card">
           <h3>Runs on Atlassian</h3>
@@ -189,7 +189,7 @@
             <tr><td>Root page ID</td><td>Empty (this page)</td><td>The numeric ID of the page whose subpages are listed (from the page URL <code>/pages/<strong>123456</strong>/</code>). Leave empty to use the page that contains the macro.</td></tr>
             <tr><td>Visible columns</td><td>All</td><td>Page status, Reviewer, Review due date, Review cycle, Overdue/Expired badge, Last reviewed, Last modified. The page title is always shown.</td></tr>
             <tr><td>Default review cycle</td><td>90 days</td><td>30, 90, 180, 365 days or none. Applied when a page first gets a reviewer, a due date or a review.</td></tr>
-            <tr><td>Mirror status to labels</td><td>Off</td><td>When on, each status change also sets a label <code>&lt;prefix&gt;&lt;status&gt;</code> and removes the previous mirror label.</td></tr>
+            <tr><td>Add status labels</td><td>Off</td><td>When on, each status change set through the app also adds the label <code>&lt;prefix&gt;&lt;status&gt;</code> if the page doesn't have it yet. The app never removes labels, so labels for earlier statuses stay on the page until someone removes them. Clearing the status adds no label.</td></tr>
             <tr><td>Label prefix</td><td><code>review-</code></td><td>Lowercase letters, digits, &ldquo;-&rdquo; or &ldquo;_&rdquo;, up to 31 characters. Example: &ldquo;In progress&rdquo; &rarr; <code>review-in-progress</code>.</td></tr>
           </tbody>
         </table>
@@ -273,7 +273,7 @@
 
       <details id="faq-license">
         <summary>What happens if the licence expires or I uninstall the app?</summary>
-        <p>Without an active licence the macro shows &ldquo;Page Review Matrix needs an active license&rdquo; instead of the table. Your pages and their <strong>native page statuses</strong> are untouched because they belong to Confluence. Mirror labels also stay on the pages. Reviewer, due-date and history data is kept while the app is installed. After uninstalling, Atlassian deletes the app's hosted data under the Forge platform's data retention rules. See the <a href="privacy.html#retention">Privacy Policy</a>.</p>
+        <p>Without an active licence the macro shows &ldquo;Page Review Matrix needs an active license&rdquo; instead of the table. Your pages and their <strong>native page statuses</strong> are untouched because they belong to Confluence. Status labels also stay on the pages. Reviewer, due-date and history data is kept while the app is installed. After uninstalling, Atlassian deletes the app's hosted data under the Forge platform's data retention rules. See the <a href="privacy.html#retention">Privacy Policy</a>.</p>
       </details>
 
       <details id="faq-reminders">
